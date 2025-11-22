@@ -1,6 +1,5 @@
 def add(a, b):
-    # BUG introducido: por accidente reemplacé la suma por resta
-    return a - b
+    return a + b
 
 def sub(a, b):
     return a - b
