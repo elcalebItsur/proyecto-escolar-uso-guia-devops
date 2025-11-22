@@ -8,6 +8,8 @@ Día 1 — Git
 - Error simulado: Olvidé cometer los cambios al principio — aprendí que siempre hay que `git add` y `git commit`.
 - Reflexión en voz alta (estudiante novato): "No entiendo bien por qué no puedo abrir un PR si no hago commit — ahora lo veo: los PRs se basan en commits. Qué útil es `git status` para recordármelo."
 
+*Problema real durante la ejecución:* Al ejecutar `pytest` en mi máquina, faltaba `pytest` en el entorno. Solución: instalarlo con `python -m pip install --user pytest`. Lección: documentar dependencias o usar un `venv`/`requirements.txt`.
+
 Día 2 — Docker
 
 - Pendiente: Añadir `Dockerfile` y probar que la app funciona en contenedor.
